@@ -1,0 +1,6 @@
+{
+  "version": "0.9.5",
+  "notes": "- Choose which channels the guide shows: Settings, Live TV and guide\n- Zapwave remembers the group you were last on\n- The group picked under Change settings for is now kept\n- Updates arrive straight from this page",
+  "size": 52282963,
+  "sha256": "5c42dabb7655d7973ad9f1d5ff527cb9b8bfa6ecc6cc2abbde9e3db056c1a788"
+}
